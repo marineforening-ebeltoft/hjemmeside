@@ -1,0 +1,10 @@
+MARINEFORENINGEN – Juleskafning V2
+
+1. Pak ZIP ud. Upload juleskafning.html og juleskafning.js til samme mappe som hjemmesidens index.html på GitHub.
+2. Rediger index.html og indsæt følgende linje på forsiden, hvor bjælken skal vises (fx lige under topbilledet):
+<script src="./juleskafning.js"></script>
+3. Gem (Commit changes). Åbn hjemmesiden og genindlæs.
+
+Bjælken vises 29/11–7/12 2026 efter dansk dato. Tilmeldingsstatus ændres 4/12. Efter 7/12 skjules modulet. Klik åbner invitationen.
+Demo-V2.html er den uændrede godkendte demo til lokal afprøvning; den skal ikke erstatte index.html.
+Ingen eksisterende filer overskrives. Integration er ikke testet på den aktive hjemmeside.
